@@ -25,7 +25,7 @@
 
     <h2>한국어 (Korean)</h2>
     <h3>1. 앱의 오프라인 동작 및 데이터 처리 원칙</h3>
-    <p>GearPilot은 <strong>100% 오프라인 로컬 연산</strong> 방식으로 동작하는 공학용 기어 강도 스크리닝 소프트웨어입니다. 앱 자체는 사용자의 개인정보 및 공학 설계 데이터를 외부 서버로 자동 수집·전송하지 않으며, 광고 SDK·원격 분석(Telemetry)·추적기를 포함하지 않습니다. 입력된 기어 제원·강종 단가·설계 이력(Revision)·연구 일지는 사용자 PC 로컬 저장소(<code>localStorage</code>) 및 사용자가 직접 내보낸 JSON·Excel·PDF 파일에만 저장됩니다.</p>
+    <p>GearPilot은 <strong>100% 오프라인 로컬 연산</strong> 방식으로 동작하는 공학용 기어 강도 사전 검토 소프트웨어입니다. 앱 자체는 사용자의 개인정보 및 공학 설계 데이터를 외부 서버로 자동 수집·전송하지 않으며, 광고 SDK·원격 분석(Telemetry)·추적기를 포함하지 않습니다. 입력된 기어 제원·강종 단가·설계 이력(Revision)·연구 일지는 사용자 PC 로컬 저장소(<code>localStorage</code>) 및 사용자가 직접 내보낸 JSON·Excel·PDF 파일에만 저장됩니다.</p>
 
     <h3>2. 오프라인 기기 식별자 및 라이선스 검증</h3>
     <p>Expert 모드 오프라인 라이선스 검증을 위해 메인보드 SMBIOS UUID 또는 Windows <code>MachineGuid</code>를 읽기 전용으로 조회하여 로컬에서 단방향 해시(SHA-256)로 변환한 <strong>가명 처리된 기기 ID</strong>(<code>GP-DEV-XXXXXXXX</code>)를 생성할 수 있습니다(조회 불가 환경에서는 로컬 저장소 임의 ID로 폴백). 원본 값과 변환된 ID 모두 앱을 통해 외부 서버로 자동 전송되지 않습니다.</p>
